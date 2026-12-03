@@ -44,7 +44,7 @@
 <ul>
   <li><a href="https://www.arewelearningyet.com/" target="_blank">AreWeLearningYet?</a> - A WIP catalog of the state of Machine Learning in Rust</li>
   <li><a href="https://www.reddit.com/r/unixporn/" target="_blank">UnixPorn</a> - The reddit community of Unix-like Ricing!</li>
-  <li><a href="https://monkeytype.com/" target="_blank">MonkeyType</a> - Relax while you train your typing skills! (It even has code typing practice modes)</li>
+  <li><a href="https://monkeytype.com/" target="_blank">MonkeyType</a> - Relax while you train your typing skills</li>
 </ul>
 
 <!---
